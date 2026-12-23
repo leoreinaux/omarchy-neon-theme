@@ -1,5 +1,7 @@
 # Neon — Omarchy Theme
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/neon)
+
 A sleek dark Omarchy theme pairing a deep obsidian-indigo canvas (`#0d0f1a`) with radiant electric cyan (`#38e8ff`), luminous cobalt blue (`#5c9aff`), and iridescent violet-magenta (`#c77dff`) accents.
 
 ![Neon Omarchy Theme Preview](preview.png)
